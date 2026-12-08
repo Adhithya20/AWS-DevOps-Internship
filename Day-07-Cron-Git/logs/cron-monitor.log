@@ -1,0 +1,204 @@
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:51:01 UTC 2026
+
+CPU Information:
+top - 11:51:01 up  1:18,  2 users,  load average: 0.00, 0.01, 0.00
+Tasks:  33 total,   1 running,  32 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.5 us,  3.3 sy,  0.0 ni, 96.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3583.1 total,   2955.7 free,    466.3 used,    240.0 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3116.8 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       465Mi       2.9Gi       3.6Mi       240Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+adhithya    7196  200  0.1   7204  4368 ?        R    11:51   0:00 ps aux --sort=-%cpu
+adhithya    7197  100  0.2  16296  7588 ?        S    11:51   0:00 head -6
+root        7187  5.8  0.1   8652  4668 ?        S    11:51   0:00 /usr/sbin/CRON -f -P
+adhithya    7190  4.5  0.0   4940  3572 ?        S    11:51   0:00 /bin/bash /home/adhithya/devops-practice/scripts/system-monitor.sh
+adhithya    7189  2.2  0.0   2880  1968 ?        Ss   11:51   0:00 /bin/sh -c /home/adhithya/devops-practice/scripts/system-monitor.sh >> /home/adhithya/devops-practice/logs/cron-monitor.log 2>&1
+
+================================
+System Monitoring Completed
+================================
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:52:01 UTC 2026
+
+CPU Information:
+top - 11:52:02 up  1:19,  2 users,  load average: 0.00, 0.01, 0.00
+Tasks:  35 total,   1 running,  34 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.0 sy,  0.0 ni, 98.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3583.1 total,   2955.7 free,    466.3 used,    240.0 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3116.8 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       464Mi       2.9Gi       3.6Mi       240Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+adhithya    7247  100  0.1   7204  4360 ?        R    11:52   0:00 ps aux --sort=-%cpu
+root        7238  3.2  0.1   8652  4668 ?        S    11:52   0:00 /usr/sbin/CRON -f -P
+root           1  0.1  0.4  24408 15460 ?        Ss   10:32   0:07 /sbin/init
+root          93  0.1  0.3  34964 11964 ?        Ss   10:32   0:06 /usr/lib/systemd/systemd-udevd
+adhithya     364  0.0  0.1   6520  5888 pts/0    Ss+  10:32   0:04 -bash
+
+================================
+System Monitoring Completed
+================================
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:53:01 UTC 2026
+
+CPU Information:
+top - 11:53:01 up  1:20,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks:  33 total,   1 running,  32 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.4 sy,  0.0 ni, 97.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3583.1 total,   2956.7 free,    465.2 used,    240.0 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3117.8 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       464Mi       2.9Gi       3.6Mi       240Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        7261  3.2  0.1   8652  4668 ?        S    11:53   0:00 /usr/sbin/CRON -f -P
+root           1  0.1  0.4  24408 15460 ?        Ss   10:32   0:07 /sbin/init
+root          93  0.1  0.3  34964 11964 ?        Ss   10:32   0:06 /usr/lib/systemd/systemd-udevd
+adhithya     364  0.0  0.1   6520  5888 pts/0    Ss+  10:32   0:04 -bash
+root          49  0.0  0.4  50384 16728 ?        S<s  10:32   0:03 /usr/lib/systemd/systemd-journald
+
+================================
+System Monitoring Completed
+================================
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:54:01 UTC 2026
+
+CPU Information:
+top - 11:54:01 up  1:21,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks:  33 total,   1 running,  32 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.5 sy,  0.0 ni, 97.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3583.1 total,   2954.5 free,    463.8 used,    243.7 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3119.2 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       463Mi       2.9Gi       3.6Mi       243Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+adhithya    7301  3.3  0.0   4940  3516 ?        S    11:54   0:00 /bin/bash /home/adhithya/devops-practice/scripts/system-monitor.sh
+root        7298  3.0  0.1   8652  4668 ?        S    11:54   0:00 /usr/sbin/CRON -f -P
+root           1  0.1  0.4  24408 15460 ?        Ss   10:32   0:07 /sbin/init
+root          93  0.1  0.3  34964 11964 ?        Ss   10:32   0:07 /usr/lib/systemd/systemd-udevd
+adhithya     364  0.0  0.1   6520  5888 pts/0    Ss+  10:32   0:04 -bash
+
+================================
+System Monitoring Completed
+================================
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:55:01 UTC 2026
+
+CPU Information:
+top - 11:55:02 up  1:22,  2 users,  load average: 0.05, 0.01, 0.00
+Tasks:  33 total,   1 running,  32 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.4 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   3583.1 total,   2955.9 free,    462.4 used,    243.7 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3120.7 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       462Mi       2.9Gi       3.6Mi       243Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+adhithya    7390 13.3  0.0   2880  1968 ?        Ss   11:55   0:00 /bin/sh -c /home/adhithya/devops-practice/scripts/system-monitor.sh >> /home/adhithya/devops-practice/logs/cron-monitor.log 2>&1
+root           1  0.1  0.4  24408 15476 ?        Ss   10:32   0:09 /sbin/init
+root          93  0.1  0.3  34964 11964 ?        Ss   10:32   0:07 /usr/lib/systemd/systemd-udevd
+adhithya     364  0.0  0.1   6520  5888 pts/0    Ss+  10:32   0:04 -bash
+root          49  0.0  0.4  50384 16744 ?        S<s  10:32   0:03 /usr/lib/systemd/systemd-journald
+
+================================
+System Monitoring Completed
+================================
+================================
+       SYSTEM MONITOR
+================================
+
+Current Date and Time:
+Tue Dec  8 11:56:01 UTC 2026
+
+CPU Information:
+top - 11:56:01 up  1:23,  2 users,  load average: 0.02, 0.01, 0.00
+Tasks:  37 total,   1 running,  36 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.0 sy,  0.0 ni, 95.3 id,  0.0 wa,  0.0 hi,  0.7 si,  0.0 st
+MiB Mem :   3583.1 total,   2953.5 free,    464.7 used,    243.7 buff/cache
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3118.4 avail Mem
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       464Mi       2.9Gi       3.6Mi       243Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.6G  954G   1% /
+
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+adhithya    7419  200  0.1   7204  4364 ?        R    11:56   0:00 ps aux --sort=-%cpu
+root        7410 11.7  0.1   8652  4668 ?        S    11:56   0:00 /usr/sbin/CRON -f -P
+adhithya    7413  3.5  0.0   4940  3492 ?        S    11:56   0:00 /bin/bash /home/adhithya/devops-practice/scripts/system-monitor.sh
+adhithya    7409  0.4  0.1   4704  4260 pts/0    S+   11:55   0:00 /bin/nano /tmp/crontab.YkSfYx/crontab
+root           1  0.1  0.4  24408 15476 ?        Ss   10:32   0:09 /sbin/init
+
+================================
+System Monitoring Completed
+================================
